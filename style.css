@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+p{
+    color: aliceblue;
+}
+a{
+   color: rgb(226, 253, 151);
+}
+#carinacarvalho{
+    margin:50px; 
+    /*margin- (margem) siginifica o espaçamento externo */
+    border: solid 77px; color: brown;
+    /*A linha que circula preenchimento e o conteúdo.*/
+    padding: 70px;
+    /*Espaço interno transparente entre o conteúdo e a borda.*/
+    background-color: blueviolet;
+    width: 50%;
+    text-align: center;
+    font-size: 30px;
+    color: azure;
+    height: 70px;
+
+}
+#carinaenikolas{
+    margin: 75px;
+    background-color: rgb(39, 225, 238);
+    text-align: center;
+    font-size: 30px;
+    color: rgb(56, 226, 141);
+    width: 50%;
+    height: 70px;
+}
+
